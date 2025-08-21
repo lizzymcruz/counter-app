@@ -1,0 +1,95 @@
+body {
+    text-align: center;
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    background-image: url("counter-bg.jpg");
+    background-size: cover;
+	background-position: center;
+}
+
+h1 {
+    margin-top: 10px;
+    margin-bottom: 10px;
+    font-size: 40px;
+}
+
+h2 {
+    font-size: 45px;
+    margin: 0;
+}
+
+p{
+    font-size: 20px;
+}
+
+button {
+    font-family: "Poppins", sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    border: none;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    color: white;
+    width: 200px;
+    margin-bottom: 10px;
+    border-radius: 50px;
+}
+
+#counter-app{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+#counter-app-wrapper{
+    width: 400px;
+    border-radius: 20px;
+    overflow: hidden;
+	background: #E6F3EC;
+	border: 5px solid #4FA8AC;
+    
+    
+}
+
+#counter-title{
+    padding: 20px 10px;  
+	border-bottom: 5px solid #4FA8AC;
+}
+
+#counter{
+    padding: 20px 0;
+   
+}
+
+#btn-wrapper{
+    padding: 0 0 30px 0;
+   
+}
+
+#entry-wrapper{
+    padding: 20px 0;
+	
+   
+}
+
+#increment-btn {
+    background: #931919;
+}
+
+#increment-btn:hover{
+    background: #880000;
+}
+
+#save-btn {
+    background: #85b230;
+}
+
+#save-btn:hover {
+    background: #6a8e26;
+}
+
+
+
